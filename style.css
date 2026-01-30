@@ -1,0 +1,75 @@
+/* Styling the Header */ 
+.header-section { 
+    display: flex; /* The Magic Line */
+    justify-content: space-between; /* Pushes items to opposite ends */
+    align-items: center; /* Centers items vertically */
+    padding: 10px 10%;
+    background-color: #333;
+    color: white;
+    ul {
+    list-style: none;
+    display: flex;
+    }
+    li {
+    padding: 20px;
+    }
+} 
+
+.me{
+    padding: 10px; /* Space inside */
+    margin: 10px auto; /* Space outside; 'auto' centers the box */
+    width: 80%; /* Make the box narrower than the screen */
+    border-radius: 10px;
+}
+
+/* Styling the Main Content */ 
+.main-content {
+    color: blue;
+    background-color:white;
+    padding: 40px; /* Space inside */
+    margin: 20px auto; /* Space outside; 'auto' centers the box */
+    width: 80%; /* Make the box narrower than the screen */
+    border-radius: 10px;
+}
+
+.ask { 
+    background-color: #e9e50a;
+    color: black; 
+    padding: 30px; 
+} 
+
+.sidebar {
+    background-color: green;
+    color: white;
+    padding: 10px;
+}
+/* Styling the Footer */ 
+.footer-section { 
+    background-color: #5c7259; 
+    color: #c8b7a6;
+    padding: 50px; 
+    text-align: center; 
+    font-size: 12px; 
+} 
+
+.cta-button{
+    background-color: #ff4757;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3;  /* Makes the change smooth, not instant */
+}
+
+.cta-button:hover{
+    background-color: #ff6b81;
+    transform: translateY(-3px);  /* Lifts the button up slightly */
+    box-shadow: 0.5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.link{
+    background-color: aqua;
+    padding: 5px;
+    color: blue;
+    text-decoration: none;
+}
